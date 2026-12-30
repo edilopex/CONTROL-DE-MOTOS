@@ -1,6 +1,5 @@
 {
   "appId": "com.controldemotos.alquiler",
   "appName": "Control de Motos",
-  "webDir": "www",
-  "bundledWebRuntime": false
+  "webDir": "www"
 }
