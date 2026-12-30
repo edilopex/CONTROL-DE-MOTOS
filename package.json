@@ -1,0 +1,9 @@
+{
+  "name": "control-alquiler-motos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Control diario de alquiler de motocicletas",
+  "scripts": {
+    "build": "echo 'Web app lista en www/'"
+  }
+}
